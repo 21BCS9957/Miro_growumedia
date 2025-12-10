@@ -4,6 +4,7 @@ import { useEffect, useState, use } from "react";
 import { useRouter } from "next/navigation";
 import WhiteboardCanvas from "@/components/WhiteboardCanvas";
 import { RoomProvider } from "@/lib/liveblocks";
+import LottieLoader from "@/components/ui/LottieLoader";
 
 interface Board {
   id: string;
@@ -85,7 +86,7 @@ export default function BoardPage({ params }: { params: Promise<{ id: string }> 
   if (loading) {
     return (
       <div className="flex items-center justify-center min-h-screen">
-        <div className="text-gray-500">Loading board...</div>
+        <LottieLoader size="lg" text="Loading board..." />
       </div>
     );
   }

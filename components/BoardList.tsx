@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import BoardCard from "./BoardCard";
 import { createClient } from "@/lib/supabase";
+import LottieLoader from "@/components/ui/LottieLoader";
 
 interface Board {
   id: string;
@@ -114,7 +115,7 @@ export default function BoardList() {
   if (loading) {
     return (
       <div className="flex items-center justify-center min-h-[400px]">
-        <div className="text-gray-500">Loading boards...</div>
+        <LottieLoader size="md" text="Loading boards..." />
       </div>
     );
   }

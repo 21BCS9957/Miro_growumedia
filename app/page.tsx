@@ -1,12 +1,6 @@
-// Dashboard page - lists all boards
-import BoardList from "@/components/BoardList";
+// Dashboard page - Premium Miro-inspired board listing
+import DashboardView from "@/components/dashboard/DashboardView";
 
 export default function Home() {
-  return (
-    <main className="min-h-screen bg-gray-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <BoardList />
-      </div>
-    </main>
-  );
+  return <DashboardView />;
 }
